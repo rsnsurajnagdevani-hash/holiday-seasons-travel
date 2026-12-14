@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env*.local
+*service-account*.json
+*credentials*.json
+
+# OS & logs
+.DS_Store
+*.log
